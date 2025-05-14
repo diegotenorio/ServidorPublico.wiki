@@ -3,7 +3,7 @@
 Este projeto é uma API RESTful desenvolvida com .NET 8 para gerenciamento de servidores públicos, aplicando arquitetura limpa com CQRS, MediatR, FluentValidation, testes automatizados e suporte a Swagger + Docker.
 
 ## 🎯 Objetivo
-Prover uma estrutura robusta e escalável para CRUD de servidores públicos, com separação clara de responsabilidades e qualidade garantida via testes automatizados.
+Construir o backend de um Sistema de Gerenciamento de Servidores Públicos utilizando arquitetura CQRS com MediatR e garantindo qualidade através de testes automatizados.
 
 ## 🔧 Tecnologias Utilizadas
 
